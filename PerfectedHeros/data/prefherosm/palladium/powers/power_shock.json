@@ -4,7 +4,7 @@
     "name": "repulsor_setup",
     "persistent_data": true,
     "background": "palladium:textures/block/titanium_block.png",
-    "icon": "palladium:lead_circuit",
+    "icon": "prefherosm:textures/icons/repulsor_and_arc_reactor_setup.png",
     "gui_display_type": "tree",
     "abilities": {
         "overcharge shoot": {
@@ -67,7 +67,7 @@
                         "type": "palladium:held",
                         "cooldown": 5,
                         "key_type": "key_bind",
-                        "needs_empty_hand": false
+                        "needs_empty_hand": true
                     }
                 ],
                 "unlocking": []
