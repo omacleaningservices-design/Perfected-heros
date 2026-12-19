@@ -1,0 +1,13 @@
+{
+    "pack": {
+        "id": "prefherosm",
+        "pack_format": 15,
+        "description": "The age of heros is here!",
+        "version": "1.0.0"
+    },
+    "dependencies": {
+        "common": {},
+        "fabric": {},
+        "forge": {}
+    }
+}

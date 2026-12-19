@@ -1,0 +1,13 @@
+{
+    "schemaVersion": 1,
+    "authors": [
+        "Zdev"
+    ],
+    "environment": "*",
+    "id": "prefherosm",
+    "version": "1.0.0",
+    "name": "Perfected Heros",
+    "description": "The age of heros is here!",
+    "icon": "logo.png",
+    "license": "All rights reserved"
+}

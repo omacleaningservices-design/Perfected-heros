@@ -1,0 +1,21 @@
+modLoader="lowcodefml"
+showAsResourcePack = false
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="prefherosm"
+version="1.0.0"
+logoFile = "logo.png"
+logoBlur = false
+displayName="Perfected Heros"
+description='''
+The age of heros is here!
+'''
+
+[[dependencies.prefherosm]]
+modId = "palladium"
+mandatory = true
+versionRange = "[4.5.10,)"
+ordering = "NONE"
+side = "BOTH"
