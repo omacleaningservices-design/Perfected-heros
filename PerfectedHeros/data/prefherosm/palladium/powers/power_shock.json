@@ -1,0 +1,56 @@
+{
+    "name": "Power Shock",
+    "persistent_data": true,
+    "background": "palladium:textures/block/titanium_block.png",
+    "icon": "palladium:lead_circuit",
+    "gui_display_type": "tree",
+    "abilities": {    "test_dummy":{
+        "type": "palladium:dummy",
+        "icon": "minecraft:blaze_rod",
+        "title": "Repulsor",
+        "bar_color": "light_blue",
+        "hidden": false,
+        "hidden_in_bar": false,
+        "list_index": 0,
+        "gui_position": [0, 0],
+        "gui_frame_type": "task",
+        "description": "Shoot a burst of heated plasma at an enemy",
+        "conditions": {
+            "enabling": [
+                                {
+                                    "type": "palladium:action",
+                                    "cooldown": 20,
+                                    "key_type": "key_bind",
+                                    "needs_empty_hand": false,
+                                    "allow_scrolling_when_crouching": true
+                                }
+            ],
+            "unlocking": []
+        }
+    },"test_dummy_2":{
+        "type": "palladium:dummy",
+        "icon": "minecraft:blaze_rod",
+        "title": "Overcharge Shot",
+        "bar_color": "light_blue",
+        "hidden": false,
+        "hidden_in_bar": false,
+        "list_index": 1,
+        "gui_position": [0, -1],
+        "gui_frame_type": "task",
+        "description": "over charge power from and arc reactor to shoot one powerful shot",
+        "conditions": {
+            "enabling": [
+                                {
+                                    "type": "palladium:action",
+                                    "cooldown": 600,
+                                    "key_type": "key_bind",
+                                    "needs_empty_hand": false,
+                                    "allow_scrolling_when_crouching": true
+                                }
+            ],
+            "unlocking": []
+        }
+    }
+
+    }
+}
